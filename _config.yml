@@ -95,3 +95,5 @@ collections:
     output: true
   prototypes:
     output: true
+
+prototypes_url: "https://ivan-huelves.github.io/interactive-typography-prototypes"
