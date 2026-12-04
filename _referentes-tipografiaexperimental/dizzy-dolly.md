@@ -18,6 +18,14 @@ permalink: /referentes-tipografiaexperimental/dizzy-dolly/
 
 ![Imagen de Dizzy Dolly](/interactive-typography/images/referentes-tipografiaexperimental/cap06_04_eulalia ramirez 05-2.png)
 
+<div style="padding:56.25% 0 0 0;position:relative;margin-bottom:1.5rem;">
+  <iframe src="https://player.vimeo.com/video/1252731008?h=0c31a24077&title=0&byline=0&portrait=0&dnt=1" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Dizzy Dolly 1" loading="lazy"></iframe>
+</div>
+
+<div style="padding:56.25% 0 0 0;position:relative;margin-bottom:1.5rem;">
+  <iframe src="https://player.vimeo.com/video/1252731006?h=b8af3776f1&title=0&byline=0&portrait=0&dnt=1" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Dizzy Dolly 2" loading="lazy"></iframe>
+</div>
+
 
 
 
