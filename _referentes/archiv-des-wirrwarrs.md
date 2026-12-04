@@ -38,7 +38,7 @@ Para esta investigación, la relevancia del caso reside en la integración de la
 * **Mantiene codificación textual:** [No](/interactive-typography/etiquetas/codificacion-textual-no/)
 
 <br>
-<a href="https://alvinlindesign.com/archiv-des-wirrwarrs-(chaos-archive" target="_blank">🔗 Ver fuente 1</a><br>
+<a href="https://alvinlindesign.com/archiv-des-wirrwarrs-(chaos-archive)" target="_blank">🔗 Ver fuente 1</a><br>
 
 
 <hr>
